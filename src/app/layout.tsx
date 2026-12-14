@@ -15,7 +15,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Mency | Portfolio",
-  description: "Personal portfolio showcasing projects, skills, and contact info",
+  description:
+    "Personal portfolio showcasing projects, skills, and contact info",
 };
 
 export default function RootLayout({
