@@ -83,7 +83,7 @@ export default function AboutPage() {
           <div className="lg:flex">
             <div className="w-[2000px]">
               <img
-                src="/Profile-1.png"
+                src="/profile-1.png"
                 alt=""
                 className="rounded-4xl hidden lg:block"
               />
