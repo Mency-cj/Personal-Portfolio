@@ -6,6 +6,7 @@ import {
   FaDownload,
   FaHtml5,
   FaNodeJs,
+  FaPython,
   FaReact,
 } from "react-icons/fa";
 import { IoLogoJavascript } from "react-icons/io5";
@@ -23,6 +24,7 @@ export default function AboutPage() {
     { name: "EXPRESS", value: 65, icon: <SiExpress /> },
     { name: "MYSQL", value: 45, icon: <DiMysql /> },
     { name: "PRISMA", value: 70, icon: <SiPrisma /> },
+    { name: "PYTHON", value: 70, icon: <FaPython /> },
   ];
   const education = [
     {
@@ -40,6 +42,27 @@ export default function AboutPage() {
       percentage: "Percentage: 66%",
     },
   ];
+  const experiences = [
+    {
+      year: "May 2026 - Present",
+      company: "Rexcoders Coding Academy",
+      description: "Full Stack Mentor",
+      percentage: "CGPA: 8.43",
+    },
+    {
+      year: "Jan 2026 - Apr 2026",
+      company: "Dhina Technologies",
+      description: "React Developer",
+      percentage: "CGPA: 8.43",
+    },
+    {
+      year: "Jun 2025 - Nov 2026",
+      company: "Rexknar Creative Solutions",
+      description: "Software Developer Intern",
+      percentage: "Percentage: 66%",
+    },
+  ];
+
   return (
     <>
       <div className="xl:px-49 px-3">
@@ -58,11 +81,19 @@ export default function AboutPage() {
         </div>
         <div className="md:px-8 pt-10 pb-20">
           <div className="lg:flex">
-            <div className="">
-              <img src="/Photo.jpg" alt="" className="rounded-4xl hidden lg:block" />
+            <div className="w-[2000px]">
+              <img
+                src="/Profile-1.png"
+                alt=""
+                className="rounded-4xl hidden lg:block"
+              />
             </div>
             <div className="hidden md:block lg:hidden pb-9">
-              <img src="/Photo-1.jpg" alt="" className="rounded-full w-[240px] h-[240px] border-[4px] border-[#252525] block mx-auto" />
+              <img
+                src="/Photo-1.jpg"
+                alt=""
+                className="rounded-full w-[240px] h-[240px] border-[4px] border-[#252525] block mx-auto"
+              />
             </div>
             <div className="lg:pl-10 px-3">
               <div>
@@ -201,27 +232,29 @@ export default function AboutPage() {
         </div>
         <hr className="border-t-1 mx-auto max-w-lg border-[#252525]" />
         <section className=" text-white py-16 lg:px-4 md:px-10">
-          <h2 className="text-3xl font-bold text-center mb-12">EDUCATION</h2>
+          <h2 className="text-3xl font-bold text-center mb-12">
+            EDUCATION & EXPERIENCE
+          </h2>
           <div className="grid md:grid-cols-2 gap-8">
             {/* Experience */}
-            {/* <div className="space-y-8">
-          {experiences.map((item, index) => (
-            <div key={index} className="flex items-start gap-4 relative">
-              <div className="flex-shrink-0">
-                <div className="bg-yellow-500 text-gray-900 w-10 h-10 flex items-center justify-center rounded-full">
-                  <FaBriefcase />
+            <div className="space-y-8">
+              {experiences.map((item, index) => (
+                <div key={index} className="flex items-start gap-4 relative">
+                  <div className="flex-shrink-0">
+                    <div className="bg-yellow-500 text-gray-900 w-10 h-10 flex items-center justify-center rounded-full">
+                      <FaBriefcase />
+                    </div>
+                  </div>
+                  <div className="flex-1 border-l border-gray-700 pl-6">
+                    <span className="text-gray-400 text-sm">{item.year}</span>
+                    <h3 className="font-bold text-lg mt-1">
+                      <span className="text-gray-400"> {item.company}</span>
+                    </h3>
+                    <p className="mt-1 text-gray-300">{item.description}</p>
+                  </div>
                 </div>
-              </div>
-              <div className="flex-1 border-l border-gray-700 pl-6">
-                <span className="text-gray-400 text-sm">{item.year}</span>
-                <h3 className="font-bold text-lg mt-1">
-                  {item.title} <span className="text-gray-400">— {item.company}</span>
-                </h3>
-                <p className="mt-1 text-gray-300">{item.description}</p>
-              </div>
+              ))}
             </div>
-          ))}
-        </div> */}
             {/* Education */}
             <div className="space-y-8">
               {education.map((item, index) => (

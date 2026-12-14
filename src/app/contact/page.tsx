@@ -10,6 +10,8 @@ import {
 } from "react-icons/fa";
 import { GrSend } from "react-icons/gr";
 import { IoLogoLinkedin, IoMap } from "react-icons/io5";
+import { SiLeetcode, SiMedium } from "react-icons/si";
+import { TbBrandLeetcode } from "react-icons/tb";
 import { VscGithub } from "react-icons/vsc";
 
 export default function ContactPage() {
@@ -97,12 +99,16 @@ export default function ContactPage() {
               </div>
               <div>
                 <ul className="flex">
-                  <Link href={"https://www.linkedin.com/in/little-mency-c-j-a69312250/"} target="_blank"
-                  rel="noopener noreferrer">
-                  <li className="w-11 h-11 flex items-center justify-center rounded-full bg-[#2b2a2a] mr-4 hover:bg-amber-400">
-                    
+                  <Link
+                    href={
+                      "https://www.linkedin.com/in/little-mency-c-j-a69312250/"
+                    }
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <li className="w-11 h-11 flex items-center justify-center rounded-full bg-[#2b2a2a] mr-4 hover:bg-amber-400">
                       <IoLogoLinkedin className="text-[18px]" />
-                  </li>
+                    </li>
                   </Link>
                   <li className="w-11 h-11 flex items-center justify-center rounded-full bg-[#2b2a2a] mr-4 hover:bg-amber-400">
                     <a href="https://github.com/Mency-cj">
@@ -111,12 +117,14 @@ export default function ContactPage() {
                   </li>
                   <li className="w-11 h-11 flex items-center justify-center rounded-full bg-[#2b2a2a] mr-4 hover:bg-amber-400">
                     <a href="">
-                      <FaInstagram className="text-[19px]" />
+                      {/* <TbBrandLeetcode className="text-[21px]" /> */}
+                      <SiLeetcode className="text-[19px]" />
                     </a>
                   </li>
                   <li className="w-11 h-11 flex items-center justify-center rounded-full bg-[#2b2a2a] mr-4 hover:bg-amber-400">
                     <a href="">
-                      <FaFacebookF className="text-[18px]" />
+                      {/* <FaFacebookF className="text-[18px]" /> */}
+                      <SiMedium className="text-[17px]" />
                     </a>
                   </li>
                 </ul>
